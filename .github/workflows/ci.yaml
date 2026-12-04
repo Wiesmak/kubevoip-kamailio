@@ -8,7 +8,7 @@ permissions:
   contents: write
   packages: write
 env:
-  IMAGE: ghcr.io/kubevoip/kubevoip-kamailio
+  IMAGE: ghcr.io/wiesmak/kubevoip-kamailio
 jobs:
   build:
     name: build ${{ matrix.platform }}
